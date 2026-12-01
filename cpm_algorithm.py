@@ -1,6 +1,10 @@
 
 def calculate_cpm(activities):
 
+    # Validate that the activity list is not empty
+    if not activities:
+        raise ValueError("At least one activity is required")
+
     # 1. Validate and prepare activities
     activity_map = {}
 
