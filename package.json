@@ -1,12 +1,28 @@
 {
-  "name": "cpm_fixed",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+    "name": "cpm_fixed",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "format": "prettier --write \"**/*.{json,yml,yaml,md,html,css,js}\"",
+        "format:check": "prettier --check \"**/*.{json,yml,yaml,md,html,css,js}\""
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "directories": {
+        "test": "tests"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/soundes0/CPM_CI_CD_test.git"
+    },
+    "bugs": {
+        "url": "https://github.com/soundes0/CPM_CI_CD_test/issues"
+    },
+    "homepage": "https://github.com/soundes0/CPM_CI_CD_test#readme",
+    "devDependencies": {
+        "prettier": "^3.10.1"
+    }
 }

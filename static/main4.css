@@ -1,23 +1,19 @@
-
-
 :root {
-    --primary: #27374D;
-    --secondary: #526D82;
-    --accent: #9DB2BF;
-    --background:  #27374D;
+    --primary: #27374d;
+    --secondary: #526d82;
+    --accent: #9db2bf;
+    --background: #27374d;
 
-    --white: #9DB2BF;
-    --text: #27374D;
-    --muted: #526D82;
+    --white: #9db2bf;
+    --text: #27374d;
+    --muted: #526d82;
 
-    --critical: #8B3A3A;
-    --critical-bg: #F8E8E8;
+    --critical: #8b3a3a;
+    --critical-bg: #f8e8e8;
 
-    --border: #DDE6ED;
-    --shadow: rgba(39, 55, 77, 0.10);
+    --border: #dde6ed;
+    --shadow: rgba(39, 55, 77, 0.1);
 }
-
-
 
 * {
     margin: 0;
@@ -37,12 +33,11 @@ body {
     width: 90%;
     max-width: 1200px;
     margin: 40px auto;
-    border-color: #DDE6ED;
+    border-color: #dde6ed;
 }
 
-
 .page-header {
-    background-color: #9DB2BF;
+    background-color: #9db2bf;
     color: var(--white);
     text-align: center;
     padding: 35px 20px;
@@ -60,8 +55,6 @@ body {
     color: var(--background);
     font-size: 15px;
 }
-
-
 
 .project-info {
     background-color: var(--white);
@@ -81,8 +74,6 @@ body {
     color: var(--muted);
 }
 
-
-
 .statistics {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -96,8 +87,9 @@ body {
     text-align: center;
     border-radius: 12px;
     box-shadow: 0 3px 10px var(--shadow);
-    transition: transform 0.2s ease,
-                box-shadow 0.2s ease;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
 .stat-card:hover {
@@ -123,9 +115,6 @@ body {
     font-size: 13px;
 }
 
-
-
-
 .section {
     background-color: var(--white);
     padding: 25px;
@@ -148,9 +137,6 @@ body {
     margin-bottom: 20px;
 }
 
-
-
-
 .critical-paths {
     display: flex;
     flex-direction: column;
@@ -159,12 +145,11 @@ body {
 }
 
 .path-card {
-    background-color: #9DB2BF;
-    
+    background-color: #9db2bf;
+
     padding: 18px 20px;
     border-radius: 8px;
     border: 1px solid var(--background);
-    
 }
 
 .path-number {
@@ -182,9 +167,6 @@ body {
     overflow-wrap: anywhere;
 }
 
-
-
-
 .graph-container {
     width: 100%;
     min-height: 300px;
@@ -195,12 +177,11 @@ body {
     justify-content: center;
 
     background-color: var(--background);
-    border: 1px dashed #DDE6ED;
+    border: 1px dashed #dde6ed;
     border-radius: 10px;
 
     overflow: auto;
 }
-
 
 /* =========================================
    9. ACTIVITY INFORMATION TABLE
@@ -240,11 +221,8 @@ td {
 }
 
 tbody tr:nth-child(even) {
-    background-color: #F3F6F8;
+    background-color: #f3f6f8;
 }
-
-
-
 
 /* =========================================
    10. ACTIVITY STATUS
@@ -270,7 +248,6 @@ tbody tr:nth-child(even) {
     font-weight: bold;
 }
 
-
 /* =========================================
    11. ACTION BUTTONS
 ========================================= */
@@ -294,8 +271,9 @@ tbody tr:nth-child(even) {
     font-size: 15px;
     font-weight: bold;
 
-    transition: background-color 0.2s ease,
-                transform 0.2s ease;
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
 }
 
 .btn:hover {
@@ -303,13 +281,11 @@ tbody tr:nth-child(even) {
     transform: translateY(-2px);
 }
 
-
 /* =========================================
    12. RESPONSIVE DESIGN
 ========================================= */
 
 @media screen and (max-width: 768px) {
-
     .container {
         width: 95%;
         margin: 20px auto;
@@ -354,13 +330,11 @@ tbody tr:nth-child(even) {
     }
 }
 
-
 /* =========================================
    13. SMALL SCREENS
 ========================================= */
 
 @media screen and (max-width: 480px) {
-
     .page-header h1 {
         font-size: 21px;
     }
@@ -382,7 +356,6 @@ tbody tr:nth-child(even) {
     }
 }
 
-
 /* ================================
    MERMAID PRECEDENCE DIAGRAM
 ================================ */
@@ -393,8 +366,8 @@ tbody tr:nth-child(even) {
     padding: 25px;
     margin-top: 20px;
 
-    background-color: #DDE6ED;
-    border: 1px solid #9DB2BF;
+    background-color: #dde6ed;
+    border: 1px solid #9db2bf;
     border-radius: 12px;
 
     overflow-x: auto;
